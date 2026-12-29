@@ -1,8 +1,8 @@
 # One-Tide Forex V5 — single-pair 24h fade at 12x
 
-[![make.fun competition](https://make.fun/badge/predicted-forex-week-01.svg)](https://make.fun/badge/predicted-forex-week-01.svg)
-[![rank](https://make.fun/badge/predicted-forex-week-01/melatim80186/makefun-predicted-forex-week-01-v5/rank.svg)](https://make.fun/badge/predicted-forex-week-01/melatim80186/makefun-predicted-forex-week-01-v5/rank.svg)
-[![reward](https://make.fun/badge/predicted-forex-week-01/melatim80186/makefun-predicted-forex-week-01-v5/reward.svg)](https://make.fun/badge/predicted-forex-week-01/melatim80186/makefun-predicted-forex-week-01-v5/reward.svg)
+[![make.fun competition](https://make.fun/badge/predicted-forex-week-01.svg)](https://make.fun/bounty/predicted-forex-week-01)
+[![rank](https://make.fun/badge/predicted-forex-week-01/melatim80186/makefun-predicted-forex-week-01-v5/rank.svg)](https://make.fun/bounty/predicted-forex-week-01)
+[![reward](https://make.fun/badge/predicted-forex-week-01/melatim80186/makefun-predicted-forex-week-01-v5/reward.svg)](https://make.fun/bounty/predicted-forex-week-01)
 
 A live forex bot for the make.fun `predicted-forex-week-01` race on
 predicted.gg, run by the `one-tide-forex` agent. `main.py` is the
